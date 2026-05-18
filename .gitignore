@@ -1,0 +1,53 @@
+# =====================================================================
+# Public repository — treat Obsidian/editor state & binaries as PRIVATE
+# Regenerate Obsidian/plugins locally after clone (settings → community plugins).
+# =====================================================================
+
+# --- Obsidian Copilot ---
+# Canonical path for chat provider keys — never publish.
+.obsidian/plugins/copilot/data.json
+
+# Embeddings-derived search artifacts (heavy + excerpts of note text).
+.obsidian/copilot-index*.json
+
+# Workspaces disclose open tabs/recent filenames.
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Any plugin persisted state (API key fields, integrations, scripting prefs).
+.obsidian/plugins/**/data.json
+
+# Smart Connections embeddings cache — machine-local, large.
+.smart-env/
+
+# Optional calendar/note plugins — commonly personal schedules.
+Calendar/
+
+# Pasted screenshots may show AWS console account bars, chats, URLs, QR codes.
+attachments/
+
+# --- Secrets & keys (general) ---
+.env
+.env.*
+!.env.example
+*.pem
+id_rsa
+id_rsa.*
+*.p12
+*.pfx
+credentials.json
+**/credentials.json
+
+# --- Editors / tooling ---
+.idea/
+*.code-workspace
+
+# --- OS / clutter ---
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# --- Logs ---
+*.log
+npm-debug.log*
